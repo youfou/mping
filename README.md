@@ -1,3 +1,5 @@
+
+
 [中文说明](https://github.com/youfou/mping/blob/master/README_ZHCN.md)
 
 # mping
@@ -35,6 +37,8 @@ host3.com | 77, 0.4%, 37.4/39.1/43.6
 ```
 
 > The `count` number represents how many replies returned from each host.
+
+> Note: By default, only the top 10 results are displayed. Use `-a` / `--all` to see all results.
 
 Also check out the help stuff for more instructions:
 
